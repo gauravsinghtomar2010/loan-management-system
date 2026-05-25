@@ -1,6 +1,6 @@
 # Loan Management System (LMS)
 
-A full-stack loan management platform built with MERN stack, Next.js, and TypeScript. The system enables borrowers to apply for loans through a multi-step application process and provides internal executives with role-based dashboards to manage loans throughout their lifecycle.
+A full-stack loan management platform built with MERN stack, Next.js, and TypeScript. The system enables borrowers to apply for loans through a multi-step application process and prrovides internal executives with role-based dashboards to manage loans throughout their lifecycle.
 
 ## 🚀 Features
 
@@ -320,6 +320,8 @@ Gaurav Tomar
 ---
 
 **Note**: This is a demonstration project for a full-stack loan management system. Ensure MongoDB is running before starting the application.
-#   l o a n - m a n a g e m e n t - s y s t e m  
- #   l o a n - m a n a g e m e n t - s y s t e m  
+#   l o a n - m a n a g e m e n t - s y s t e m 
+ 
+ #   l o a n - m a n a g e m e n t - s y s t e m 
+ 
  
